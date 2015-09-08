@@ -14,5 +14,7 @@ msm8226: LA.BF.1.1.2.1-11600-8x26.0
 
 msm8974: LA.BF.1.1.1-04310-8x74.0
 
+msm8660: M8260AAABQNLZA313065
+
 `I didn't pick the commit '0ce96e9 target: msm8226: update dsi pll lock sequence'`
 `It seems to be for 8226 and the 8226 branch doesn't have this commit.`
